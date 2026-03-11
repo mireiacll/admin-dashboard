@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+
+    grid-template-columns: 200px 1fr; /* sidebar width + main content width */
+    grid-template-rows: 80px 1fr; /* header height + content height */
+
+    height: 100vh;
+}
+
+.sidebar{
+    grid-row: 1/3; /* spans both header and main content */
+    grid-column: 1/2; /* first column */
+    background:#2d8bbf;   /* blue */
+    color:white;
+}
+
+.header{
+    grid-row: 1/2; /* first row */
+    grid-column: 2/3; /* second column */
+    background: #f5f5f5;   /* light grey */
+}
+
+.main-content{
+    grid-column: 2/3; /* second column */
+    grid-row: 2/3; /* second row */
+    background: #e6e6e6;   /* light grey */
+}

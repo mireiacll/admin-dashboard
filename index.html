@@ -5,17 +5,147 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard</title>
     <link href="styles.css" rel="stylesheet" type="text/css" />
+    <link href="https://cdn.jsdelivr.net/npm/@mdi/font/css/materialdesignicons.min.css" rel="stylesheet">
 </head>
 <body>
     <div class="container">
+
         <div class="sidebar">
-            Sidebar
+            <div class="branding">
+                <span class="mdi mdi-view-dashboard"></span>
+                <h1>Dashboard</h1>
+            </div>
+            <div class="nav">
+                <div class="nav-item">
+                    <span class="mdi mdi-home"></span>
+                    <p>Home</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-card-account-details"></span>
+                    <p>Profile</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-message"></span>
+                    <p>Messages</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-history"></span>
+                    <p>History</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-file-document-multiple"></span>
+                    <p>Tasks</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-account-group"></span>
+                    <p>Communities</p>
+                </div>
+            </div>
+            <div class="settings">
+                <div class="nav-item">
+                    <span class="mdi mdi-cog"></span>
+                    <p>Settings</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-help-box"></span>
+                    <p>Support</p>
+                </div>
+                <div class="nav-item">
+                    <span class="mdi mdi-shield-check"></span>
+                    <p>Privacy</p>
+                </div>
+            </div>
         </div>
+
         <div class="header">
-            Header
+            <div class="search">
+                <span class="mdi mdi-magnify"></span>
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="user-top">
+                <span class="mdi mdi-bell-ring"></span>
+                <span class="mdi mdi-account-circle"></span>
+                <span>Morgan Oakley</span>
+            </div>
+            <div class="greeting">
+                <span class="mdi mdi-account-circle"></span>
+                <div>
+                <p>Hi there,</p>
+                <h2>Morgan Oakley (@morgan)</h2>
+                </div>
+            </div>
+            <div class="buttons">
+                <button>New</button>
+                <button>Upload</button>
+                <button>Share</button>
+            </div>
         </div>
+
         <div class="main-content">
-            Main Content
+            <div class="projects-section">
+                <h3>Your Projects</h3>
+                <div class="projects">
+                    <div class="card">
+                        <h4>Super Cool Project</h4>
+                        <p>Some description text about the project.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-fork"></span>
+                        </div>
+                    </div>
+                    <div class="card">Project</div>
+                    <div class="card">Project</div>
+                    <div class="card">Project</div>
+                    <div class="card">Project</div>
+                    <div class="card">Project</div>
+                </div>
+            </div>
+            <div class="announcements">
+                <h3>Announcements</h3>
+                <div class="announcement">
+                    <h5>Site Maintenance</h5>
+                    <p>Some text here</p>
+                </div>
+                <div class="announcement">
+                    <h5>Community Share Day</h5>
+                    <p>Some text here</p>
+                </div>
+                <div class="announcement">
+                    <h5>Updated Privacy Policy</h5>
+                    <p>Some text here</p>
+                </div>
+            </div>
+            <div class="trending">
+                <div class="trend-user">
+                    <img src="https://via.placeholder.com/40">
+                    <div>
+                        <p>@tegan</p>
+                        <p>World Peace Builder</p>
+                    </div>
+                </div>
+                <div class="trend-user">
+                    <img src="https://via.placeholder.com/40">
+                    <div>
+                        <p>@morgan</p>
+                        <p>Super Cool Project</p>
+                    </div>
+                </div>
+                <div class="trend-user">
+                    <img src="https://via.placeholder.com/40">
+                    <div>
+                        <p>@kendall</p>
+                        <p>Life Changing App</p>
+                    </div>
+                </div>
+                <div class="trend-user">
+                    <img src="https://via.placeholder.com/40">
+                    <div>
+                        <p>@alex</p>
+                        <p>No Traffic Maker</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
     
